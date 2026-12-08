@@ -1,0 +1,201 @@
+{
+  "data_sha256": "1b47d1f5fcc0224e868db95e00aa78d266278c88bdb03a3c27e8ce487b3dbf89",
+  "data_status": "original_synthetic_fixture_only",
+  "description": "Five ordered synthetic spot-burden classes with radial masking, training-only centroids and quadratic weighted kappa. No real fundus images or retinopathy severity claims.",
+  "evaluation": {
+    "model": {
+      "centers": [
+        [
+          -1.4059663202602495,
+          1.399651142021571
+        ],
+        [
+          -0.6912807056214187,
+          0.6918897396890311
+        ],
+        [
+          0.010866564900941381,
+          -0.060424304515200276
+        ],
+        [
+          0.7046549393456544,
+          -0.6600358104811569
+        ],
+        [
+          1.3817255216350732,
+          -1.371080766714247
+        ]
+      ],
+      "fit_split": "train",
+      "mean": [
+        0.13867791842475385,
+        0.6179782686633022
+      ],
+      "sd": [
+        0.08413011406262348,
+        0.03989419287767994
+      ]
+    },
+    "test": {
+      "accuracy": 0.8,
+      "cohens_kappa": 0.7500000000000001,
+      "confusion_rows_true": [
+        [
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "macro_f1_defined_classes": 0.7847619047619048,
+      "per_class_f1": [
+        1.0,
+        1.0,
+        0.8571428571428571,
+        0.4,
+        0.6666666666666666
+      ],
+      "predictions": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        0,
+        1,
+        2,
+        2,
+        4,
+        0,
+        1,
+        2,
+        4,
+        4
+      ],
+      "quadratic_weighted_kappa": 0.9491525423728814,
+      "support": 15
+    },
+    "validation": {
+      "accuracy": 0.8,
+      "cohens_kappa": 0.7500000000000001,
+      "confusion_rows_true": [
+        [
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ],
+      "macro_f1_defined_classes": 0.7761904761904762,
+      "per_class_f1": [
+        1.0,
+        0.8571428571428571,
+        0.6666666666666666,
+        0.5,
+        0.8571428571428571
+      ],
+      "predictions": [
+        0,
+        1,
+        2,
+        2,
+        4,
+        0,
+        1,
+        2,
+        3,
+        4,
+        0,
+        1,
+        1,
+        4,
+        4
+      ],
+      "quadratic_weighted_kappa": 0.9523809523809523,
+      "support": 15
+    }
+  },
+  "limitations": [
+    "No public biomedical dataset downloaded or trained on.",
+    "Generator labels are not clinical findings.",
+    "No clinical validity or benchmark comparison to real-data papers."
+  ],
+  "manifest_audit": {
+    "duplicate_payloads": 0,
+    "group_overlap": 0,
+    "groups": 15,
+    "records": 75,
+    "split_records": {
+      "test": 15,
+      "train": 45,
+      "validation": 15
+    }
+  },
+  "schema_version": 1,
+  "seed": 20261208,
+  "source_sha256": {
+    "config.json": "0eddcc029a58639c30220d82285fe3979e7544f81f4b6419fafd5f6023baf8f7",
+    "pipeline.py": "f825aa2f6b37930ca9bf9711845558b2000d86a6d5fda2d1f93f4d56740b16ca",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/common.py": "81e82960e1d754abf05c9176bbb8ed3a42cb12d630901d82bf53adcaf91ced4c",
+    "src/method.py": "39e4f177e05bd016b676e35a9d2d1f9f0d2e81a616463e6a64c826665657f792"
+  }
+}
